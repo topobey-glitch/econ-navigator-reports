@@ -11,6 +11,7 @@
 | 2026-12-18 간밤 미국 증시 | https://topobey-glitch.github.io/econ-navigator-reports/reports/2026-12-18/report.pdf | https://topobey-glitch.github.io/econ-navigator-reports/reports/2026-12-18/ |
 | 라오어 무한매수법 1분 가이드 | https://topobey-glitch.github.io/econ-navigator-reports/reports/infinite-buy/guide.pdf | https://topobey-glitch.github.io/econ-navigator-reports/reports/infinite-buy/ |
 | AI 투자 자동화 리포트 (AI 비서 + 토스증권) | https://topobey-glitch.github.io/econ-navigator-reports/reports/toss-ai-automation/guide.pdf | — |
+| 섀넌의 도깨비 × 켈리 리포트 (SOXL 37% : 현금 63%) | https://topobey-glitch.github.io/econ-navigator-reports/reports/shannon-kelly/guide.pdf | — |
 
 ## 구성
 
@@ -18,6 +19,7 @@
 - `reports/2026-12-18/` — 12/18 간밤 미국 증시 리포트 (`report.pdf`, `index.html`, 차트 3장)
 - `reports/infinite-buy/` — 라오어 무한매수법 1분 가이드 (`guide.pdf`, `index.html`, 차트 3장)
 - `reports/toss-ai-automation/` — AI 투자 자동화 리포트 (`guide.pdf`, A4 9쪽 · 차트 4장)
+- `reports/shannon-kelly/` — 섀넌의 도깨비 × 켈리 리포트 (`guide.pdf`, A4 8쪽 · 차트 4장 · SOXL 일봉 백테스트)
 - `assets/` — 공통 스타일(`style.css`), A4 인쇄용 스타일(`print.css`), 파비콘(`favicon.svg`)
 
 ## 새 리포트 추가
