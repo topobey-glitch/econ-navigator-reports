@@ -1,0 +1,29 @@
+# econ-navigator-reports
+
+**경제 네비게이터 · Econ Navigator (@econ_navigator)** 공개 리포트 저장소입니다.
+매일 아침 1분, 간밤 미국 증시와 투자 전략을 고화질 A4 PDF 리포트로 정리합니다.
+
+## 공개 URL (GitHub Pages)
+
+| 리포트 | PDF 직링크 | 웹 페이지 |
+|---|---|---|
+| 리포트 허브 | — | https://topobey-glitch.github.io/econ-navigator-reports/ |
+| 2026-12-18 간밤 미국 증시 | https://topobey-glitch.github.io/econ-navigator-reports/reports/2026-12-18/report.pdf | https://topobey-glitch.github.io/econ-navigator-reports/reports/2026-12-18/ |
+| 라오어 무한매수법 1분 가이드 | https://topobey-glitch.github.io/econ-navigator-reports/reports/infinite-buy/guide.pdf | https://topobey-glitch.github.io/econ-navigator-reports/reports/infinite-buy/ |
+
+## 구성
+
+- `index.html` — 모바일 PDF 목차 허브 (최신 리포트 카드 + PDF 열기 버튼 + 채널 연결)
+- `reports/2026-12-18/` — 12/18 간밤 미국 증시 리포트 (`report.pdf`, `index.html`, 차트 3장)
+- `reports/infinite-buy/` — 라오어 무한매수법 1분 가이드 (`guide.pdf`, `index.html`, 차트 3장)
+- `assets/` — 공통 스타일(`style.css`), A4 인쇄용 스타일(`print.css`), 파비콘(`favicon.svg`)
+
+## 새 리포트 추가
+
+1. `reports/YYYY-MM-DD/` 폴더에 `index.html`과 `img/` 차트 3장을 둔다.
+2. 브라우저 인쇄(인쇄 → PDF) 또는 Playwright/Chromium으로 A4 PDF를 만들어 같은 폴더에 `report.pdf`로 저장한다. (`print.css`가 헤더·푸터·표지 레이아웃을 담당)
+3. `index.html` 허브의 카드 목록에 새 리포트 카드를 추가하고 `main` 브랜치에 푸시한다.
+
+## 고지
+
+이곳의 모든 내용은 정보 제공 목적이며 투자 권유가 아닙니다. 투자 판단의 책임은 본인에게 있습니다.

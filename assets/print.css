@@ -1,0 +1,393 @@
+/* ==========================================================================
+   Econ Navigator · A4 PDF / print layout
+   Used by the browser ("인쇄 → PDF") and by the Playwright PDF builder.
+   ========================================================================== */
+
+@page {
+  size: A4;
+  margin: 13mm 0 14mm;
+}
+
+@media print {
+  html,
+  body {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  html {
+    background: #03111d !important;
+  }
+
+  body {
+    background-color: #03111d !important;
+    background-image:
+      radial-gradient(820px 420px at 50% -140px, rgba(56, 189, 248, 0.2), transparent 70%),
+      radial-gradient(520px 320px at 108% 4%, rgba(45, 212, 191, 0.1), transparent 70%),
+      linear-gradient(180deg, #062033 0%, #041827 42%, #03111d 100%) !important;
+    background-attachment: scroll !important;
+    background-repeat: no-repeat !important;
+    background-size: 100% 100% !important;
+    font-family: "Noto Sans KR Variable", var(--font) !important;
+    font-size: 10.5pt;
+    line-height: 1.75;
+    color: var(--text);
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: "Noto Sans KR Variable", var(--font) !important;
+  }
+
+  /* screen-only UI */
+  .topbar,
+  .no-print,
+  .pdf-cta,
+  .footer-nav,
+  .btn-row {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .wrap {
+    max-width: 178mm;
+    width: 178mm;
+    margin: 0 auto;
+    padding: 0;
+  }
+
+  /* ---------- Report header ---------- */
+
+  .report-header {
+    padding: 2mm 0 2mm;
+  }
+
+  .report-header .pill-row {
+    margin-bottom: 4mm;
+  }
+
+  .pill {
+    font-size: 8pt;
+    padding: 3px 9px;
+  }
+
+  .report-header .title {
+    font-size: 21.5pt;
+    line-height: 1.36;
+    margin: 3mm 0 3mm;
+  }
+
+  .meta-line {
+    font-size: 8.2pt;
+    gap: 2px 10px;
+  }
+
+  .disclaimer-note {
+    font-size: 8.5pt;
+    line-height: 1.65;
+    margin-top: 3.5mm;
+    padding: 2.5mm 3.5mm;
+    break-inside: avoid;
+  }
+
+  .stat-grid {
+    gap: 2.2mm;
+    margin: 4mm 0 2mm;
+    break-inside: avoid;
+  }
+
+  .stat {
+    padding: 2.6mm 1.5mm 2.2mm;
+    border-radius: 3mm;
+  }
+
+  .stat b {
+    font-size: 12pt;
+  }
+
+  .stat span {
+    font-size: 7.2pt;
+    margin-top: 1px;
+  }
+
+  /* ---------- Article ---------- */
+
+  .article p {
+    font-size: 10.4pt;
+    line-height: 1.82;
+    margin: 0 0 0.42em;
+    orphans: 3;
+    widows: 3;
+  }
+
+  .article .dots {
+    margin: 4.5mm 0;
+    font-size: 9pt;
+    break-after: avoid;
+    break-before: avoid;
+  }
+
+  .figure {
+    max-width: 124mm;
+    margin: 3.5mm auto 4.5mm;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .figure .frame {
+    padding: 2mm;
+    border-radius: 4.5mm;
+    box-shadow: 0 6mm 10mm -5mm rgba(0, 0, 0, 0.75);
+  }
+
+  .figure img {
+    border-radius: 3mm;
+    max-height: 170mm;
+    width: auto;
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  .figure figcaption {
+    font-size: 7.6pt;
+    line-height: 1.6;
+    margin-top: 2mm;
+    padding: 0 1mm;
+  }
+
+  .verdict {
+    margin: 5mm 0 3mm;
+    padding: 4.5mm 4.5mm 1.2mm;
+    border-radius: 4.5mm;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .verdict-label {
+    font-size: 8pt;
+    margin-bottom: 2.5mm;
+  }
+
+  .verdict p {
+    font-size: 10.2pt;
+    line-height: 1.8;
+  }
+
+  .source-box {
+    margin-top: 5mm;
+    padding: 3.5mm 4mm;
+    font-size: 7.9pt;
+    line-height: 1.7;
+    border-radius: 3.5mm;
+    break-inside: avoid;
+  }
+
+  .source-box .source-label {
+    font-size: 6.8pt;
+    margin-bottom: 1.5mm;
+  }
+
+  .tag-list {
+    gap: 1.5mm;
+    margin-top: 3.5mm;
+    break-inside: avoid;
+  }
+
+  .tag-list li {
+    font-size: 7.8pt;
+    padding: 2px 8px;
+  }
+
+  .site-footer {
+    margin-top: 5mm;
+    padding: 3.5mm 0 0;
+    font-size: 7.6pt;
+    line-height: 1.65;
+    break-inside: avoid;
+  }
+
+  .site-footer .footer-brand {
+    font-size: 8.4pt;
+    margin-bottom: 1.5mm;
+  }
+
+  /* ---------- Infinite-buy guide ---------- */
+
+  .principle {
+    margin-top: 0;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .principle + .principle {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  .step-chip {
+    font-size: 8pt;
+    padding: 3px 10px;
+    margin-bottom: 2.5mm;
+  }
+
+  .principle h2 {
+    font-size: 20pt;
+    line-height: 1.32;
+    margin-bottom: 1.5mm;
+  }
+
+  .principle .sub {
+    font-size: 9.2pt;
+    margin-bottom: 3mm;
+  }
+
+  .point-list {
+    gap: 1.3mm;
+  }
+
+  .point-list li {
+    font-size: 9.1pt;
+    line-height: 1.55;
+    padding: 1.9mm 3.4mm 1.9mm 8.5mm;
+    border-radius: 3mm;
+    break-inside: avoid;
+  }
+
+  .point-list li::before {
+    left: 3.6mm;
+    top: 3.4mm;
+    width: 1.7mm;
+    height: 1.7mm;
+  }
+
+  .record-grid {
+    gap: 2mm;
+    margin: 2.5mm 0 1.2mm;
+    break-inside: avoid;
+  }
+
+  .record {
+    padding: 2mm 1.5mm 1.8mm;
+    border-radius: 3mm;
+  }
+
+  .record span {
+    font-size: 7.2pt;
+  }
+
+  .record b {
+    font-size: 11.5pt;
+    margin-top: 0;
+  }
+
+  .principle .figure {
+    max-width: 112mm;
+    margin: 2.5mm auto 3mm;
+  }
+
+  .principle .figure img {
+    max-height: 140mm;
+  }
+
+  .teaser {
+    margin-top: 18mm;
+    padding: 14mm 6mm;
+    border-radius: 5mm;
+    break-inside: avoid;
+    break-before: page;
+    page-break-before: always;
+  }
+
+  .teaser .kicker {
+    font-size: 8pt;
+  }
+
+  .teaser h2 {
+    font-size: 24pt;
+  }
+
+  .teaser p {
+    font-size: 9.6pt;
+  }
+
+  .teaser-handle {
+    margin: 2mm 0 0 !important;
+    padding-top: 3mm;
+    border-top: 1px solid var(--line-strong);
+    color: var(--sky) !important;
+    font-weight: 700;
+    font-size: 9pt !important;
+  }
+
+  .teaser + .source-box {
+    margin-top: 6mm;
+  }
+
+  /* Cover-like first page */
+  .guide-cover,
+  .report-cover {
+    break-after: page;
+    page-break-after: always;
+    padding-top: 2mm;
+  }
+
+  .toc {
+    margin-top: 7mm;
+    padding: 5mm 5.5mm;
+    border-radius: 4.5mm;
+    border: 1px solid var(--line);
+    background: rgba(3, 17, 29, 0.5);
+    break-inside: avoid;
+  }
+
+  .toc-title {
+    margin: 0 0 3mm;
+    font-size: 8pt;
+    letter-spacing: 0.14em;
+    color: var(--muted);
+    font-weight: 800;
+  }
+
+  .toc ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 2.2mm;
+  }
+
+  .toc li {
+    display: flex;
+    align-items: baseline;
+    gap: 3mm;
+    font-size: 9.2pt;
+    color: var(--text-2);
+    line-height: 1.5;
+  }
+
+  .toc li b {
+    color: var(--teal);
+    font-weight: 800;
+    flex: none;
+    width: 12mm;
+  }
+
+  .toc li .pg {
+    margin-left: auto;
+    color: var(--muted);
+    font-size: 8pt;
+    flex: none;
+  }
+
+  .cover-note {
+    margin: 7mm 0 0;
+    text-align: center;
+    font-size: 8.2pt;
+    line-height: 1.8;
+    color: var(--muted);
+  }
+}
