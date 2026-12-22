@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://topobey-glitch.github.io/econ-navigator-reports/sitemap.xml

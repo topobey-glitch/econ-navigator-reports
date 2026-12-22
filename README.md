@@ -15,12 +15,21 @@
 
 ## 구성
 
-- `index.html` — 모바일 PDF 목차 허브 (최신 리포트 카드 + PDF 열기 버튼 + 채널 연결)
+- `index.html` — 모바일 PDF 목차 허브 (최신 리포트 카드 + PDF 열기 버튼 + 채널 연결 + 일일 리포트 바로가기)
+- `daily/` — 일일 미국 증시 HTML 리포트 목록 (최신순 14편, 2026-12-08 ~ 2026-12-23)
+- `daily/YYYY-MM-DD/` — 날짜별 일일 리포트 (`index.html` + 차트 PNG 3장, 반응형·다크 네이비 테마)
+- `sitemap.xml`, `robots.txt`, `ads.txt` — 검색엔진·AdSense 준비 파일 (ads.txt는 pub ID 발급 후 주석 해제)
 - `reports/2026-12-18/` — 12/18 간밤 미국 증시 리포트 (`report.pdf`, `index.html`, 차트 3장)
 - `reports/infinite-buy/` — 라오어 무한매수법 1분 가이드 (`guide.pdf`, `index.html`, 차트 3장)
 - `reports/toss-ai-automation/` — AI 투자 자동화 리포트 (`guide.pdf`, A4 9쪽 · 차트 4장)
 - `reports/shannon-kelly/` — 섀넌의 도깨비 × 켈리 리포트 (`guide.pdf`, A4 8쪽 · 차트 4장 · SOXL 일봉 백테스트)
-- `assets/` — 공통 스타일(`style.css`), A4 인쇄용 스타일(`print.css`), 파비콘(`favicon.svg`)
+- `assets/` — 공통 스타일(`style.css`), 일일 리포트 스타일(`daily.css`), A4 인쇄용 스타일(`print.css`), 파비콘(`favicon.svg`)
+
+## 일일 리포트 공개 URL
+
+- 목록: https://topobey-glitch.github.io/econ-navigator-reports/daily/
+- 최신(2026-12-23): https://topobey-glitch.github.io/econ-navigator-reports/daily/2026-12-23/
+- 예: https://topobey-glitch.github.io/econ-navigator-reports/daily/2026-12-08/
 
 ## 새 리포트 추가
 

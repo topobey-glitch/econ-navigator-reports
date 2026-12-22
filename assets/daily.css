@@ -1,0 +1,418 @@
+/* ==========================================================================
+   Econ Navigator · 일일 미국 증시 리포트 (daily)
+   Extends assets/style.css (deep-navy ocean theme, mobile-first)
+   ========================================================================== */
+
+/* ---------- Daily nav (detail page, under the title) ---------- */
+
+.daily-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  margin: 16px 0 0;
+}
+
+.daily-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: rgba(3, 17, 29, 0.5);
+  color: var(--text-2);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.daily-nav a:hover,
+.daily-nav a:focus-visible {
+  background: rgba(92, 200, 255, 0.12);
+  border-color: rgba(92, 200, 255, 0.5);
+  color: var(--text);
+}
+
+/* ---------- Core summary box ---------- */
+
+.summary-box {
+  position: relative;
+  overflow: hidden;
+  margin: 22px 0 4px;
+  padding: 18px 18px 6px;
+  border-radius: var(--radius);
+  border: 1px solid rgba(92, 200, 255, 0.36);
+  background:
+    radial-gradient(360px 180px at 100% 0%, rgba(92, 200, 255, 0.16), transparent 70%),
+    linear-gradient(155deg, rgba(14, 53, 80, 0.95) 0%, rgba(8, 32, 50, 0.95) 100%);
+  box-shadow: var(--shadow);
+}
+
+.summary-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(92, 200, 255, 0.45);
+  background: rgba(92, 200, 255, 0.12);
+  color: var(--sky);
+  font-size: 12.5px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.summary-box ul {
+  margin: 0;
+  padding: 0 0 0 1.15em;
+}
+
+.summary-box li {
+  margin: 0 0 0.65em;
+  font-size: 16.5px;
+  line-height: 1.82;
+  color: var(--text);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.summary-box li::marker {
+  color: var(--sky);
+}
+
+.summary-box strong {
+  color: #ffffff;
+  font-weight: 800;
+}
+
+/* ---------- Inline highlight (==text==) ---------- */
+
+mark {
+  background: linear-gradient(transparent 52%, rgba(247, 198, 90, 0.42) 52%);
+  color: #ffffff;
+  padding: 0 3px;
+  border-radius: 3px;
+  font-weight: 700;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.article p mark {
+  color: #ffffff;
+}
+
+/* ---------- Text body tweaks ---------- */
+
+.article-body {
+  padding-top: 10px;
+}
+
+.article-body > p:first-child {
+  color: var(--muted);
+  font-size: 14.5px;
+  line-height: 1.75;
+  margin-bottom: 1.2em;
+}
+
+.article-body p strong {
+  color: #ffffff;
+}
+
+/* ---------- Source links ---------- */
+
+.source-links {
+  margin-top: 22px;
+  padding: 16px 17px;
+  border-radius: 16px;
+  border: 1px dashed var(--line-strong);
+  background: rgba(3, 17, 29, 0.55);
+}
+
+.source-links h2.source-label {
+  display: block;
+  margin: 0 0 10px;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 800;
+  color: var(--text-2);
+}
+
+.source-links ul {
+  margin: 0;
+  padding: 0 0 0 1.15em;
+  list-style: decimal;
+}
+
+.source-links li {
+  margin: 0 0 0.65em;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.source-links li:last-child {
+  margin-bottom: 0;
+}
+
+.source-links li a {
+  color: var(--sky);
+  font-weight: 700;
+  text-decoration: none;
+  margin-right: 8px;
+}
+
+.source-links li a:hover,
+.source-links li a:focus-visible {
+  text-decoration: underline;
+}
+
+.source-links .link-url {
+  display: block;
+  color: rgba(138, 169, 191, 0.78);
+  font-size: 11.5px;
+  word-break: break-all;
+}
+
+/* ---------- Pager ---------- */
+
+.pager {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 28px;
+}
+
+.pager-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 13px 15px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+  background: rgba(11, 42, 65, 0.55);
+  color: var(--text-2);
+  text-decoration: none;
+  font-size: 13px;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.pager-item span {
+  color: var(--muted);
+  font-size: 11.5px;
+  font-weight: 700;
+}
+
+.pager-item b {
+  color: var(--text);
+  font-size: 14.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.pager-item.next {
+  text-align: right;
+}
+
+a.pager-item:hover,
+a.pager-item:focus-visible {
+  border-color: var(--line-strong);
+  background: rgba(92, 200, 255, 0.1);
+}
+
+.pager-item.disabled {
+  opacity: 0.55;
+}
+
+/* ---------- Ad slot placeholder ---------- */
+
+.ad-slot {
+  margin: 22px 0;
+  padding: 10px;
+  border-radius: 14px;
+  border: 1px dashed var(--line);
+  background: rgba(3, 17, 29, 0.35);
+  text-align: center;
+  overflow: hidden;
+}
+
+/* ---------- Daily list page ---------- */
+
+.daily-hero {
+  padding-bottom: 18px;
+}
+
+.daily-card-list {
+  display: grid;
+  gap: 14px;
+}
+
+.daily-card {
+  display: grid;
+  grid-template-columns: 86px 1fr;
+  gap: 14px;
+  align-items: start;
+  padding: 16px 16px 14px;
+}
+
+.daily-thumb {
+  overflow: hidden;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  box-shadow: 0 10px 22px -14px rgba(0, 0, 0, 0.8);
+}
+
+.daily-thumb img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.daily-card-body {
+  min-width: 0;
+}
+
+.daily-card .pill-row {
+  margin-bottom: 8px;
+}
+
+.daily-card .card-title {
+  margin: 0 0 7px;
+  font-size: 17.5px;
+  line-height: 1.45;
+}
+
+.daily-card .card-summary {
+  font-size: 13.5px;
+  line-height: 1.7;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.daily-card .card-more {
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+/* ---------- Root hub section ---------- */
+
+.daily-hub {
+  padding: 20px 18px 18px;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background:
+    radial-gradient(360px 190px at 100% 0%, rgba(45, 212, 191, 0.14), transparent 70%),
+    linear-gradient(158deg, rgba(15, 56, 84, 0.94) 0%, rgba(8, 32, 50, 0.94) 100%);
+  box-shadow: var(--shadow);
+}
+
+.daily-hub-lead {
+  margin: 0 0 14px;
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: var(--text-2);
+  word-break: keep-all;
+}
+
+.daily-latest {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.daily-latest-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+  background: rgba(3, 17, 29, 0.45);
+  color: var(--text-2);
+  text-decoration: none;
+  font-size: 13.5px;
+  line-height: 1.5;
+  word-break: keep-all;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.daily-latest-item .date {
+  flex: none;
+  padding: 3px 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(247, 198, 90, 0.4);
+  background: rgba(247, 198, 90, 0.1);
+  color: var(--gold);
+  font-size: 11.5px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.daily-latest-item:hover,
+.daily-latest-item:focus-visible {
+  border-color: var(--line-strong);
+  background: rgba(92, 200, 255, 0.1);
+  color: var(--text);
+}
+
+/* ---------- Desktop ---------- */
+
+@media (min-width: 640px) {
+  .daily-card {
+    grid-template-columns: 112px 1fr;
+    gap: 18px;
+    padding: 18px 20px 16px;
+  }
+
+  .daily-card .card-title {
+    font-size: 19px;
+  }
+
+  .daily-card .card-summary {
+    font-size: 14px;
+  }
+
+  .daily-latest {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 420px) {
+  .summary-box {
+    padding: 16px 15px 4px;
+  }
+
+  .summary-box li {
+    font-size: 15.5px;
+    line-height: 1.8;
+  }
+
+  .daily-card {
+    grid-template-columns: 72px 1fr;
+    gap: 11px;
+    padding: 14px 13px 12px;
+  }
+
+  .daily-card .card-title {
+    font-size: 16px;
+  }
+
+  .daily-card .card-summary {
+    font-size: 12.5px;
+  }
+
+  .source-links,
+  .source-box {
+    padding: 14px 14px;
+  }
+}
