@@ -16,7 +16,7 @@
 ## 구성
 
 - `index.html` — 모바일 PDF 목차 허브 (최신 리포트 카드 + PDF 열기 버튼 + 채널 연결 + 일일 리포트 바로가기)
-- `daily/` — 일일 미국 증시 HTML 리포트 목록 (최신순 14편, 2026-12-08 ~ 2026-12-23)
+- `daily/` — 일일 미국 증시 HTML 리포트 목록 (최신순 15편, 2026-12-08 ~ 2026-12-24)
 - `daily/YYYY-MM-DD/` — 날짜별 일일 리포트 (`index.html` + 차트 PNG 3장, 반응형·다크 네이비 테마)
 - `sitemap.xml`, `robots.txt`, `ads.txt` — 검색엔진·AdSense 준비 파일 (ads.txt는 pub ID 발급 후 주석 해제)
 - `reports/2026-12-18/` — 12/18 간밤 미국 증시 리포트 (`report.pdf`, `index.html`, 차트 3장)
